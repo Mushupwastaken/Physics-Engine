@@ -83,7 +83,7 @@ namespace priv {
     const float* matA = transformA.getMatrix();
     const float* matB = transformB.getMatrix();
     
-    //Orient dirVec to the dir & scale of  inverse transform
+    //Orient dirVec to the dir & scale of the inverse transform
     sf::Vector2f localDirA{dirVec.x * matA[0] + dirVec.y * matA[1], dirVec.x * matA[4] + dirVec.y * matA[5]};
     sf::Vector2f localDirB{-dirVec.x * matB[0] - dirVec.y * matB[1], -dirVec.x * matB[4] - dirVec.y * matB[5]};
     
